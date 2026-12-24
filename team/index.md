@@ -12,13 +12,21 @@ Science is a team endeavor. We strive to foster an inclusive, collaborative, and
 {% include section.html %}
 
 {% include list.html data="members" component="portrait" filter="role == 'pi'" %}
-{% include list.html data="members" component="portrait" filter="role != 'pi' and role != 'mascot'" %}
+{% include list.html data="members" component="portrait" filter="role != 'pi' and role != 'mascot' and role != 'alumni'" %}
+
+{% include section.html %}
+
+## Who's been in the lab, and when
+
+{% include gantt.html exclude="mascot" %}
 
 {% include section.html background="images/background.jpg" dark=true %}
 
 {% include section.html %}
 
 ## Lab Pets
+
+The most important members of the lab.
 
 {% include list.html data="members" component="portrait" filter="role == 'mascot'" %}
 
@@ -27,6 +35,8 @@ Science is a team endeavor. We strive to foster an inclusive, collaborative, and
 {% include section.html %}
 
 ## Lab Alumni
+
+We're proud of where our people go next.
 
 {% include list.html data="members" component="portrait" filter="role == 'alumni'" %}
 

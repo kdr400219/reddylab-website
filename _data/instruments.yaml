@@ -1,0 +1,40 @@
+# Instruments and capabilities shown on the Resources page.
+#
+# Each entry becomes a card. `group` decides which section it appears under:
+#   in-house  — equipment in our own lab space
+#   shared    — core facility / shared instruments we routinely use
+#   compute   — computational resources
+#
+# TODO: these are placeholders based on the methods described on the Research
+# page. Correct the names, models and descriptions, and delete anything we
+# don't actually have access to.
+
+- title: "TODO: Äkta FPLC"
+  group: in-house
+  image: images/photo.jpg
+  description: "TODO: protein purification — describe the model and what it's used for."
+
+- title: "TODO: Fluorimeter / plate reader"
+  group: in-house
+  image: images/photo.jpg
+  description: "TODO: fluorescence-based transport and binding assays."
+
+- title: "TODO: Electrophysiology rig"
+  group: in-house
+  image: images/photo.jpg
+  description: "TODO: solid-supported membrane or patch-clamp measurements of transport."
+
+- title: "TODO: Cryo-EM (shared)"
+  group: shared
+  image: images/photo.jpg
+  description: "TODO: name the facility, microscope and detector, and how to get time on it."
+
+- title: "TODO: Mass spectrometry (shared)"
+  group: shared
+  image: images/photo.jpg
+  description: "TODO: name the core facility and what we use it for."
+
+- title: "TODO: Computing cluster"
+  group: compute
+  image: images/AI.jpg
+  description: "TODO: phylogenetics, AlphaFold2 predictions and deep mutational scanning analysis — name the cluster and how lab members get accounts."

@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+{% include section.html %}
+
+<h1>{{ page.title }}</h1>
+
+{% if page.subtitle %}
+  <p>{{ page.subtitle }}</p>
+{% endif %}
+
+{%
+  include post-info.html
+  author=page.author
+  published=page.date
+  updated=page.last_modified_at
+  tags=page.tags
+  taglink="resources"
+%}
+
+{% include section.html %}
+
+{{ content }}
+
+{% include section.html %}
+
+<p class="center">
+  <a href="{{ "resources" | relative_url }}">← All resources</a>
+</p>

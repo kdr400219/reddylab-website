@@ -1,16 +1,16 @@
 - title: How do transporters work?
   group: featured
-  image: images/photo.jpg
+  image: images/illustrations/transport-cycle.svg
   description: We use cryo-electron microscopy to visualize these molecular machines in action, taking structural snapshots along the transport cycle. Combined with biochemical, biophysical, and electrophysiological assays of transporter mechanisms, we can gain insights into transporter architecture, conformational states, substrate-binding sites, and drug-binding pockets.
 
 - title: Limitations of structure-function studies
   group: featured
-  image: images/photo.jpg
+  image: images/illustrations/hidden-states.svg
   description: Subtle, allosteric changes in conformational dynamics and energetics - invisible in structural snapshots alone - can set critical functional properties, including substrate specificity and affinity, energy coupling, and transport rate. Our lack of understanding of these properties is a major bottleneck in understanding how transporters work.
 
 - title: Complementary methods to mine important features
   group: featured
-  image: images/photo.jpg
+  image: images/illustrations/sequence-function.svg
   description: Our work aims to identify and zoom in on these key regulatory regions. We use computational and experimental methods to pinpoint the naturally occurring and engineered sequence variations that result in different functions. We then design experiments to contextualize these sequence variations to the transporter’s structure, function, and dynamics.
 
 - title: Reconstructing the evolution of diverse transporter functions
@@ -18,7 +18,7 @@
   description: We use computational phylogenetics to infer how transporter sequences evolved to have different functions. Then, we can reconstruct the amino acid sequences of ‘ancestral’ transporters, express and purify the engineered proteins in the lab, and experimentally connect these evolutionary sequence changes to the resulting structure-function changes.
 
 - title: Comprehensively probing sequence-function landscapes of transporters
-  image: images/DE.jpg
+  image: images/DE.png
   description: We also develop high-throughput readouts of transporter function, enabling assessment of thousands to millions of individual transporter variants at a time. By systematically altering every site of the entire transporter sequence, we can guide the discovery of hidden regulatory features and engineer different functional properties.
 
 - title: Applying our insights to AI/ML

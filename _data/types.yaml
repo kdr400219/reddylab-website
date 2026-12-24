@@ -26,7 +26,12 @@ mascot:
   icon: fa-solid fa-dog
   description: Mascot
 
+staff:
+  icon: fa-solid fa-flask
+  description: Staff Scientist
+
 alumni:
+  icon: fa-solid fa-user-check
   description: Alumni
 
 # general
@@ -225,9 +230,24 @@ data:
   tooltip: Data
 
 pdb:
-  icon: fa-solid fa-database
+  icon: fa-solid fa-cube
   text: PDB
-  tooltip: PDB
+  tooltip: Structure in the Protein Data Bank
+
+emdb:
+  icon: fa-solid fa-circle-nodes
+  text: EMDB
+  tooltip: Cryo-EM map in the Electron Microscopy Data Bank
+
+addgene:
+  icon: fa-solid fa-vial
+  text: Plasmids
+  tooltip: Plasmids available from Addgene
+
+code:
+  icon: fa-solid fa-terminal
+  text: Code
+  tooltip: Analysis code
 
 package:
   icon: fa-solid fa-box

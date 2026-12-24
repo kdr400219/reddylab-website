@@ -1,0 +1,128 @@
+{% comment %}
+  Lab-member timeline (Gantt chart).
+
+  Draws one bar per member, from their `start:` to their `end:` — or to today,
+  if they have no `end:`. Anyone without a `start:` is listed in a note
+  underneath instead, so nobody silently disappears from the chart.
+
+  Front matter used, in each file under _members/:
+    start: 2025-08     # month they joined, as YYYY-MM
+    end:   2026-05     # month they left — leave this out for current members
+    role:  phd         # sets the bar colour
+    affiliation: ...   # the label written inside the bar
+
+  Usage:
+    {% include gantt.html %}                  every member
+    {% include gantt.html exclude="mascot" %} every member except one role
+{% endcomment %}
+
+{% assign skip = include.exclude | default: "mascot" %}
+
+{% assign people = site.members | where_exp: "m", "m.role != skip" %}
+{% assign dated = people | where_exp: "m", "m.start" | sort: "start" %}
+{% assign undated = people | where_exp: "m", "m.start == nil" %}
+
+{%- comment -%} today, as a month index: year * 12 + month {%- endcomment -%}
+{% assign now_i = site.time | date: "%Y" | times: 12 | plus: site.time | date: "%m" | times: 1 %}
+{% assign now_y = site.time | date: "%Y" | times: 1 %}
+{% assign now_m = site.time | date: "%m" | times: 1 %}
+{% assign now_i = now_y | times: 12 | plus: now_m %}
+
+{% if dated.size > 0 %}
+
+  {%- comment -%} earliest start {%- endcomment -%}
+  {% assign first = dated | first %}
+  {% assign sp = first.start | split: "-" %}
+  {% assign min_i = sp[0] | times: 12 | plus: sp[1] %}
+
+  {%- comment -%} latest end (or today) {%- endcomment -%}
+  {% assign max_i = now_i %}
+  {% for m in dated %}
+    {% if m.end %}
+      {% assign ep = m.end | split: "-" %}
+      {% assign ei = ep[0] | times: 12 | plus: ep[1] %}
+      {% if ei > max_i %}{% assign max_i = ei %}{% endif %}
+    {% endif %}
+  {% endfor %}
+
+  {%- comment -%} pad out to whole calendar years so gridlines line up {%- endcomment -%}
+  {% assign min_year = min_i | minus: 1 | divided_by: 12 %}
+  {% assign max_year = max_i | minus: 1 | divided_by: 12 %}
+  {% assign chart_start = min_year | times: 12 | plus: 1 %}
+  {% assign chart_end = max_year | plus: 1 | times: 12 | plus: 1 %}
+  {% assign span = chart_end | minus: chart_start %}
+  {% assign year_count = max_year | minus: min_year | plus: 1 %}
+
+<div class="gantt" style="--gantt-years: {{ year_count }}">
+  <div class="gantt-scroll">
+    <div class="gantt-inner">
+
+      <div class="gantt-axis" aria-hidden="true">
+        {% for y in (min_year..max_year) %}
+          <div class="gantt-year"><span>{{ y }}</span></div>
+        {% endfor %}
+      </div>
+
+      {% assign today_pct = now_i | minus: chart_start | times: 10000 | divided_by: span %}
+      <div class="gantt-today" style="left: {{ today_pct | divided_by: 100.0 }}%" aria-hidden="true"><span>today</span></div>
+
+      <ol class="gantt-rows">
+        {% for m in dated %}
+          {% assign sp = m.start | split: "-" %}
+          {% assign si = sp[0] | times: 12 | plus: sp[1] %}
+          {% if m.end %}
+            {% assign ep = m.end | split: "-" %}
+            {% assign ei = ep[0] | times: 12 | plus: ep[1] %}
+            {% assign ongoing = false %}
+          {% else %}
+            {% assign ei = now_i %}
+            {% assign ongoing = true %}
+          {% endif %}
+          {% assign dur = ei | minus: si %}
+          {% if dur < 1 %}{% assign dur = 1 %}{% endif %}
+          {% assign left_pct = si | minus: chart_start | times: 10000 | divided_by: span %}
+          {% assign width_pct = dur | times: 10000 | divided_by: span %}
+          {% assign type = site.data.types[m.role] %}
+          {% assign label = m.affiliation | default: m.description | default: type.description %}
+          {% if ongoing %}{% assign range = m.start | append: " – present" %}{% else %}{% assign range = m.start | append: " – " | append: m.end %}{% endif %}
+
+          <li class="gantt-row">
+            <div class="gantt-label">
+              <a href="{{ m.url | relative_url | uri_escape }}">{{ m.name }}</a>
+            </div>
+            <div class="gantt-lane">
+              <div
+                class="gantt-bar"
+                data-role="{{ m.role }}"
+                {% if ongoing %}data-ongoing="true"{% endif %}
+                style="left: {{ left_pct | divided_by: 100.0 }}%; width: {{ width_pct | divided_by: 100.0 }}%"
+                data-tooltip="{{ m.name | regex_strip | xml_escape }} — {{ range | xml_escape }}"
+              >
+                <span class="gantt-bar-text">{{ label }}</span>
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+
+    </div>
+  </div>
+
+  <div class="gantt-key">
+    {% assign roles = "pi,postdoc,phd,staff,programmer,undergrad,alumni" | split: "," %}
+    {% for role in roles %}
+      {% assign in_use = dated | where: "role", role %}
+      {% if in_use.size > 0 %}
+        {% assign type = site.data.types[role] %}
+        <span class="gantt-key-item"><i data-role="{{ role }}"></i>{{ type.description | default: role }}</span>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+{% endif %}
+
+{% if undated.size > 0 %}
+  {% capture missing %}No start date yet for {% for m in undated %}{{ m.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}, so they aren't on the timeline. Add `start: YYYY-MM` to their file in `_members/` to include them.{% endcapture %}
+  {% include alert.html type="info" content=missing %}
+{% endif %}

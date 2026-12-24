@@ -41,5 +41,5 @@
 </div>
 
 {% if include.tags %}
-  {% include tags.html tags=include.tags link="blog" %}
+  {% assign taglink = include.taglink | default: "news" %}{% include tags.html tags=include.tags link=taglink %}
 {% endif %}

@@ -1,7 +1,7 @@
 ---
 title: Research
 nav:
-  order: 2
+  order: 1
   tooltip: Projects, datasets, and more
 ---
 

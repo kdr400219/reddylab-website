@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Placeholder portrait">
+  <rect width="400" height="400" fill="#3D5A52"/>
+  <circle cx="200" cy="200" r="126" fill="none" stroke="#E6F0EC" stroke-opacity="0.28" stroke-width="5"/>
+  <text x="200" y="200" fill="#E6F0EC" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="118" font-weight="700" letter-spacing="4" text-anchor="middle" dominant-baseline="central">JM</text>
+</svg>
