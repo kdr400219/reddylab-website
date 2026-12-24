@@ -145,20 +145,24 @@ html header[data-big] {
 }
 
 html header[data-big] .logo {
-  height: 150px;
+  height: 185px;
   filter: drop-shadow(0 12px 44px var(--glow));
 }
 
-html header[data-big] .title {
-  font-size: clamp(2rem, 5vw, 3.1rem);
-  background: linear-gradient(94deg, var(--primary), var(--secondary));
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
+// The lab name is not set as text anywhere in the masthead (show-title: false
+// in _config.yaml) because the logo already reads REDDY LAB. If it is ever
+// turned back on, it inherits the heading font and needs a size here.
+
+// With the logo carrying the name on its own, give it more room on the home
+// page and let the subtitle do the explaining.
+html header[data-big] .subtitle {
+  font-size: 0.8rem;
+  letter-spacing: 0.17em;
+  opacity: 0.85;
 }
 
-html header[data-big] .subtitle {
-  font-size: 0.78rem;
+html header:not([data-big]) .subtitle {
+  font-size: 0.68rem;
 }
 
 // --- surfaces: cards, citations, portraits, alerts ---------------------------

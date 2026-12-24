@@ -20,7 +20,7 @@ Science is a team endeavor. We strive to foster an inclusive, collaborative, and
 
 {% include gantt.html exclude="mascot" %}
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include section.html background="images/background.svg" dark=true %}
 
 {% include section.html %}
 
@@ -30,7 +30,7 @@ The most important members of the lab.
 
 {% include list.html data="members" component="portrait" filter="role == 'mascot'" %}
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include section.html background="images/background.svg" dark=true %}
 
 {% include section.html %}
 
@@ -40,4 +40,4 @@ We're proud of where our people go next.
 
 {% include list.html data="members" component="portrait" filter="role == 'alumni'" %}
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include section.html background="images/background.svg" dark=true %}

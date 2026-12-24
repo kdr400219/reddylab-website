@@ -42,7 +42,7 @@ How a lab works matters as much as what it works on. This page is our attempt to
 
 **Your next step is part of the project.** Not everyone here is going to run an academic lab, and that's not a failure mode. Industry, biotech, teaching, policy, data science, medicine — we'll help you aim at what you actually want, and we'd rather hear about it early than be surprised at the end.
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include section.html background="images/background.svg" dark=true %}
 
 {% include section.html %}
 

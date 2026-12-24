@@ -1,9 +1,13 @@
 # site properties and page defaults
 title: Reddy Lab
+# The logo already reads "REDDY LAB", so the name is not repeated as text in the
+# masthead. The title above is still used for browser tabs, search results and
+# link previews.
+show-title: false
 subtitle: Department of Molecular Medicine · University of South Florida
 description: Structure-function, evolution, and engineering of membrane transport
-header: images/background.jpg
-footer: images/background.jpg
+header: images/background.svg
+footer: images/background.svg
 proofer: false
 # site social media and other links
 links:
