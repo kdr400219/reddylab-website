@@ -4,7 +4,7 @@
 name: "Example: your lab pet"
 image: images/placeholders/pet.svg
 role: mascot
-affiliation: Chief Morale Officer
+description: Chief Morale Officer
 ---
 
 Replace this file with your lab's actual pets. Copy it once per pet, rename the

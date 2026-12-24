@@ -13,17 +13,7 @@ What we can do, what we use to do it, and how we do it. Much of this is written 
 
 ## Instruments &amp; capabilities
 
-### In our lab
-
-{% include list.html component="card" data="instruments" filter="group == 'in-house'" %}
-
-### Shared &amp; core facilities
-
-{% include list.html component="card" data="instruments" filter="group == 'shared'" %}
-
-### Computational
-
-{% include list.html component="card" data="instruments" filter="group == 'compute'" %}
+{% include list.html component="card" data="instruments" %}
 
 {% include section.html %}
 

@@ -82,7 +82,7 @@
           {% assign left_pct = si | minus: chart_start | times: 10000 | divided_by: span %}
           {% assign width_pct = dur | times: 10000 | divided_by: span %}
           {% assign type = site.data.types[m.role] %}
-          {% assign label = m.affiliation | default: m.description | default: type.description %}
+          {% assign label = m.description | default: type.description %}
           {% if ongoing %}{% assign range = m.start | append: " – present" %}{% else %}{% assign range = m.start | append: " – " | append: m.end %}{% endif %}
 
           <li class="gantt-row">

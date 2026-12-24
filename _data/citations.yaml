@@ -1,13 +1,12 @@
-# DO NOT EDIT, GENERATED AUTOMATICALLY
-
+---
 - id: doi:10.1038/s41594-025-01652-z
   title: Evolutionary analysis reveals the origin of sodium coupling in glutamate
     transporters
   authors:
-  - '**Krishna D. Reddy#**'
+  - "**Krishna D. Reddy#**"
   - Burha Rasool
   - Farideh Badichi Akher
-  - "Nemanja Kutle\u0161i\u0107"
+  - Nemanja Kutlešić
   - Swati Pant
   - Olga Boudker#
   publisher: Nature Structural &amp; Molecular Biology
@@ -22,35 +21,23 @@
   - type: perspective
     link: https://www.nature.com/articles/s41594-025-01625-2
   - type: pdb
-    text: 9BGY
-    link: https://www.rcsb.org/structure/9BGY
-  - type: pdb
-    text: 9BGZ
-    link: https://www.rcsb.org/structure/9BGZ
-  - type: pdb
-    text: 9BH0
-    link: https://www.rcsb.org/structure/9BH0
-  - type: pdb
-    text: 9BH1
-    link: https://www.rcsb.org/structure/9BH1
-  - type: pdb
-    text: 9BH2
-    link: https://www.rcsb.org/structure/9BH2
+    text: PDB (5 models)
+    link: https://www.rcsb.org/search?q=rcsb_pubmed_container_identifiers.pubmed_id:38106174
   - type: emdb
-    text: "EMD-44526\u201344530"
-    link: https://www.ebi.ac.uk/emdb/search/citation_pubmedid:40855135?rows=10
+    text: EMDB (5 maps)
+    link: https://www.ebi.ac.uk/emdb/search/citation_pubmedid:38106174
   - type: addgene
-    text: Plasmids
     link: https://www.addgene.org/240248/
   - type: data
     text: Data availability
     link: https://www.nature.com/articles/s41594-025-01652-z#data-availability
+  image: images/publications/nsmb-2025.svg
 - id: doi:10.1021/jacs.3c01003
   title: Environmentally Ultrasensitive Fluorine Probe to Resolve Protein Conformational
     Ensembles by <sup>19</sup>F NMR and Cryo-EM
   authors:
   - Yun Huang
-  - '**Krishna D. Reddy**'
+  - "**Krishna D. Reddy**"
   - Clay Bracken
   - Biao Qiu
   - Wenhu Zhan
@@ -66,19 +53,20 @@
   - type: preprint
     link: https://www.biorxiv.org/content/10.1101/2022.03.29.486269v3
   - type: pdb
-    text: 7UGV
-    link: https://www.rcsb.org/structure/7UGV
-  - type: pdb
-    text: 7UGX
-    link: https://www.rcsb.org/structure/7UGX
+    text: PDB (2 models)
+    link: https://www.rcsb.org/search?q=rcsb_pubmed_container_identifiers.pubmed_id:37023263
+  - type: emdb
+    text: EMDB maps
+    link: https://www.ebi.ac.uk/emdb/search/citation_pubmedid:37023263
   - type: data
     text: Supporting information
     link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10119980/
+  image: images/Huang_JACS_2023.jpeg
 - id: doi:10.1085/jgp.202213131
   title: The archaeal glutamate transporter homologue GltPh shows heterogeneous substrate
     binding
   authors:
-  - '**Krishna D. Reddy#**'
+  - "**Krishna D. Reddy#**"
   - Didar Ciftci
   - Amanda J. Scopelliti
   - Olga Boudker#
@@ -92,7 +80,7 @@
   - type: preprint
     link: https://www.biorxiv.org/content/10.1101/2021.07.08.451670v2
   - type: pdb
-    text: 7RCP
+    text: PDB 7RCP
     link: https://www.rcsb.org/structure/7RCP
   - type: emdb
     text: EMD-24405
@@ -100,11 +88,12 @@
   - type: data
     text: Supplemental data
     link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9044058/
+  image: images/publications/jgp-2022.svg
 - id: doi:10.1080/07391102.2016.1217275
   title: Physicochemical sequence characteristics that influence <i>S</i>-palmitoylation
     propensity
   authors:
-  - '**Krishna D. Reddy^**'
+  - "**Krishna D. Reddy^**"
   - Jashwanth Malipeddi^
   - Shelly DeForte
   - Vikas Pejaver
@@ -122,7 +111,7 @@
     disorder
   authors:
   - Jillian N Whelan^
-  - '**Krishna D. Reddy^**'
+  - "**Krishna D. Reddy^**"
   - Vladimir N Uversky
   - Michael N Teng
   publisher: Molecular BioSystems
@@ -137,7 +126,7 @@
   authors:
   - David A. Mitchell
   - Laura D. Hamel
-  - '**Krishna D. Reddy**'
+  - "**Krishna D. Reddy**"
   - Lynn Farh
   - Logan M. Rettew
   - Phillip R. Sanchez
@@ -153,7 +142,7 @@
     during yeast mitosis
   authors:
   - Insung Na
-  - '**Krishna D. Reddy**'
+  - "**Krishna D. Reddy**"
   - Leonid Breydo
   - Bin Xue
   - Vladimir N Uversky
@@ -168,7 +157,7 @@
     on protein aggregation'
   authors:
   - Leonid Breydo
-  - '**Krishna D. Reddy**'
+  - "**Krishna D. Reddy**"
   - Alessandro Piai
   - Isabella C. Felli
   - Roberta Pierattelli

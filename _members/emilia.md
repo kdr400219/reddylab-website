@@ -1,10 +1,9 @@
 ---
 name: Emilia Tugolukova, M.S.
-role: bioinformatics technician
-# TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
+image: images/team/emilia.jpg
+role: programmer
+description: Bioinformatics Specialist
 start: 2025-08
-affiliation: Bioinformatics Specialist
-image: images/emilia.jpg
 links:
   email: emiliatugolukova@usf.edu
   linkedin: https://www.linkedin.com/in/emilia-tugolukova

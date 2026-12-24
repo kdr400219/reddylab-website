@@ -1,10 +1,9 @@
 ---
 name: Morgan Dooley, M.S.
-image: images/morgan.jpg
+image: images/team/morgan.jpg
 role: staff
-# TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
+description: Lab Manager / Technician
 start: 2025-05
-affiliation: Lab Manager/Technician
 links:
   email: mdooley302@usf.edu
   orcid: 0009-0008-2144-9831
