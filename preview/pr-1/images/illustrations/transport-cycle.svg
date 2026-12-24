@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" role="img" aria-label="Schematic of a membrane transporter moving substrate across a lipid bilayer">
+  <defs>
+    <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1316"/><stop offset="1" stop-color="#15121f"/>
+    </linearGradient>
+    <radialGradient id="tc-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#82AEA1" stop-opacity="0.45"/><stop offset="1" stop-color="#82AEA1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tc-prot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9BC6B8"/><stop offset="1" stop-color="#4E7468"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#tc-bg)"/>
+  <circle cx="500" cy="375" r="330" fill="url(#tc-glow)"/>
+
+  <!-- lipid bilayer -->
+  <rect x="0" y="300" width="1000" height="150" fill="#82AEA1" fill-opacity="0.07"/>
+  <g fill="#82AEA1" fill-opacity="0.45" stroke="#82AEA1" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round" stroke-fill="none">
+    <g fill="#82AEA1" stroke="#82AEA1"><circle cx="14" cy="300" r="11"/><path d="M9.5,300 L7,346"/><path d="M18.5,300 L21,346"/><circle cx="43" cy="300" r="11"/><path d="M38.5,300 L36,346"/><path d="M47.5,300 L50,346"/><circle cx="72" cy="300" r="11"/><path d="M67.5,300 L65,346"/><path d="M76.5,300 L79,346"/><circle cx="101" cy="300" r="11"/><path d="M96.5,300 L94,346"/><path d="M105.5,300 L108,346"/><circle cx="130" cy="300" r="11"/><path d="M125.5,300 L123,346"/><path d="M134.5,300 L137,346"/><circle cx="159" cy="300" r="11"/><path d="M154.5,300 L152,346"/><path d="M163.5,300 L166,346"/><circle cx="188" cy="300" r="11"/><path d="M183.5,300 L181,346"/><path d="M192.5,300 L195,346"/><circle cx="217" cy="300" r="11"/><path d="M212.5,300 L210,346"/><path d="M221.5,300 L224,346"/><circle cx="246" cy="300" r="11"/><path d="M241.5,300 L239,346"/><path d="M250.5,300 L253,346"/><circle cx="275" cy="300" r="11"/><path d="M270.5,300 L268,346"/><path d="M279.5,300 L282,346"/><circle cx="304" cy="300" r="11"/><path d="M299.5,300 L297,346"/><path d="M308.5,300 L311,346"/><circle cx="333" cy="300" r="11"/><path d="M328.5,300 L326,346"/><path d="M337.5,300 L340,346"/><circle cx="362" cy="300" r="11"/><path d="M357.5,300 L355,346"/><path d="M366.5,300 L369,346"/><circle cx="391" cy="300" r="11"/><path d="M386.5,300 L384,346"/><path d="M395.5,300 L398,346"/><circle cx="420" cy="300" r="11"/><path d="M415.5,300 L413,346"/><path d="M424.5,300 L427,346"/><circle cx="449" cy="300" r="11"/><path d="M444.5,300 L442,346"/><path d="M453.5,300 L456,346"/><circle cx="478" cy="300" r="11"/><path d="M473.5,300 L471,346"/><path d="M482.5,300 L485,346"/><circle cx="507" cy="300" r="11"/><path d="M502.5,300 L500,346"/><path d="M511.5,300 L514,346"/><circle cx="536" cy="300" r="11"/><path d="M531.5,300 L529,346"/><path d="M540.5,300 L543,346"/><circle cx="565" cy="300" r="11"/><path d="M560.5,300 L558,346"/><path d="M569.5,300 L572,346"/><circle cx="594" cy="300" r="11"/><path d="M589.5,300 L587,346"/><path d="M598.5,300 L601,346"/><circle cx="623" cy="300" r="11"/><path d="M618.5,300 L616,346"/><path d="M627.5,300 L630,346"/><circle cx="652" cy="300" r="11"/><path d="M647.5,300 L645,346"/><path d="M656.5,300 L659,346"/><circle cx="681" cy="300" r="11"/><path d="M676.5,300 L674,346"/><path d="M685.5,300 L688,346"/><circle cx="710" cy="300" r="11"/><path d="M705.5,300 L703,346"/><path d="M714.5,300 L717,346"/><circle cx="739" cy="300" r="11"/><path d="M734.5,300 L732,346"/><path d="M743.5,300 L746,346"/><circle cx="768" cy="300" r="11"/><path d="M763.5,300 L761,346"/><path d="M772.5,300 L775,346"/><circle cx="797" cy="300" r="11"/><path d="M792.5,300 L790,346"/><path d="M801.5,300 L804,346"/><circle cx="826" cy="300" r="11"/><path d="M821.5,300 L819,346"/><path d="M830.5,300 L833,346"/><circle cx="855" cy="300" r="11"/><path d="M850.5,300 L848,346"/><path d="M859.5,300 L862,346"/><circle cx="884" cy="300" r="11"/><path d="M879.5,300 L877,346"/><path d="M888.5,300 L891,346"/><circle cx="913" cy="300" r="11"/><path d="M908.5,300 L906,346"/><path d="M917.5,300 L920,346"/><circle cx="942" cy="300" r="11"/><path d="M937.5,300 L935,346"/><path d="M946.5,300 L949,346"/><circle cx="971" cy="300" r="11"/><path d="M966.5,300 L964,346"/><path d="M975.5,300 L978,346"/></g>
+    <g fill="#82AEA1" stroke="#82AEA1"><circle cx="14" cy="450" r="11"/><path d="M9.5,450 L7,404"/><path d="M18.5,450 L21,404"/><circle cx="43" cy="450" r="11"/><path d="M38.5,450 L36,404"/><path d="M47.5,450 L50,404"/><circle cx="72" cy="450" r="11"/><path d="M67.5,450 L65,404"/><path d="M76.5,450 L79,404"/><circle cx="101" cy="450" r="11"/><path d="M96.5,450 L94,404"/><path d="M105.5,450 L108,404"/><circle cx="130" cy="450" r="11"/><path d="M125.5,450 L123,404"/><path d="M134.5,450 L137,404"/><circle cx="159" cy="450" r="11"/><path d="M154.5,450 L152,404"/><path d="M163.5,450 L166,404"/><circle cx="188" cy="450" r="11"/><path d="M183.5,450 L181,404"/><path d="M192.5,450 L195,404"/><circle cx="217" cy="450" r="11"/><path d="M212.5,450 L210,404"/><path d="M221.5,450 L224,404"/><circle cx="246" cy="450" r="11"/><path d="M241.5,450 L239,404"/><path d="M250.5,450 L253,404"/><circle cx="275" cy="450" r="11"/><path d="M270.5,450 L268,404"/><path d="M279.5,450 L282,404"/><circle cx="304" cy="450" r="11"/><path d="M299.5,450 L297,404"/><path d="M308.5,450 L311,404"/><circle cx="333" cy="450" r="11"/><path d="M328.5,450 L326,404"/><path d="M337.5,450 L340,404"/><circle cx="362" cy="450" r="11"/><path d="M357.5,450 L355,404"/><path d="M366.5,450 L369,404"/><circle cx="391" cy="450" r="11"/><path d="M386.5,450 L384,404"/><path d="M395.5,450 L398,404"/><circle cx="420" cy="450" r="11"/><path d="M415.5,450 L413,404"/><path d="M424.5,450 L427,404"/><circle cx="449" cy="450" r="11"/><path d="M444.5,450 L442,404"/><path d="M453.5,450 L456,404"/><circle cx="478" cy="450" r="11"/><path d="M473.5,450 L471,404"/><path d="M482.5,450 L485,404"/><circle cx="507" cy="450" r="11"/><path d="M502.5,450 L500,404"/><path d="M511.5,450 L514,404"/><circle cx="536" cy="450" r="11"/><path d="M531.5,450 L529,404"/><path d="M540.5,450 L543,404"/><circle cx="565" cy="450" r="11"/><path d="M560.5,450 L558,404"/><path d="M569.5,450 L572,404"/><circle cx="594" cy="450" r="11"/><path d="M589.5,450 L587,404"/><path d="M598.5,450 L601,404"/><circle cx="623" cy="450" r="11"/><path d="M618.5,450 L616,404"/><path d="M627.5,450 L630,404"/><circle cx="652" cy="450" r="11"/><path d="M647.5,450 L645,404"/><path d="M656.5,450 L659,404"/><circle cx="681" cy="450" r="11"/><path d="M676.5,450 L674,404"/><path d="M685.5,450 L688,404"/><circle cx="710" cy="450" r="11"/><path d="M705.5,450 L703,404"/><path d="M714.5,450 L717,404"/><circle cx="739" cy="450" r="11"/><path d="M734.5,450 L732,404"/><path d="M743.5,450 L746,404"/><circle cx="768" cy="450" r="11"/><path d="M763.5,450 L761,404"/><path d="M772.5,450 L775,404"/><circle cx="797" cy="450" r="11"/><path d="M792.5,450 L790,404"/><path d="M801.5,450 L804,404"/><circle cx="826" cy="450" r="11"/><path d="M821.5,450 L819,404"/><path d="M830.5,450 L833,404"/><circle cx="855" cy="450" r="11"/><path d="M850.5,450 L848,404"/><path d="M859.5,450 L862,404"/><circle cx="884" cy="450" r="11"/><path d="M879.5,450 L877,404"/><path d="M888.5,450 L891,404"/><circle cx="913" cy="450" r="11"/><path d="M908.5,450 L906,404"/><path d="M917.5,450 L920,404"/><circle cx="942" cy="450" r="11"/><path d="M937.5,450 L935,404"/><path d="M946.5,450 L949,404"/><circle cx="971" cy="450" r="11"/><path d="M966.5,450 L964,404"/><path d="M975.5,450 L978,404"/></g>
+  </g>
+
+  <!-- transporter body: two outward-facing lobes with a pore between them -->
+  <path fill="url(#tc-prot)" d="M330 268 q58 -22 104 2 q26 14 26 46 l0 68 q0 26 -22 38 q-30 16 -30 46 l0 60 q0 30 -34 42 q-52 18 -92 -8 q-28 -18 -28 -56 l0 -186 q0 -38 36 -52 z"/>
+  <path fill="url(#tc-prot)" d="M670 268 q-58 -22 -104 2 q-26 14 -26 46 l0 68 q0 26 22 38 q30 16 30 46 l0 60 q0 30 34 42 q52 18 92 -8 q28 -18 28 -56 l0 -186 q0 -38 -36 -52 z"/>
+
+  <!-- substrate on its way through -->
+  <g fill="#B48BDE">
+    <circle cx="500" cy="150" r="26" opacity="0.35"/>
+    <circle cx="500" cy="375" r="30"/>
+    <circle cx="500" cy="606" r="26" opacity="0.35"/>
+  </g>
+  <g fill="#B48BDE" opacity="0.55">
+    <circle cx="500" cy="228" r="7"/><circle cx="500" cy="258" r="7"/><circle cx="500" cy="288" r="7"/>
+    <circle cx="500" cy="462" r="7"/><circle cx="500" cy="492" r="7"/><circle cx="500" cy="522" r="7"/>
+  </g>
+  <path d="M500 640 l-16 -26 h32 z" fill="#B48BDE" opacity="0.8"/>
+
+  <!-- ion gradient cue -->
+  <g fill="#8FBCAE" opacity="0.5">
+    <circle cx="150" cy="120" r="9"/><circle cx="212" cy="168" r="9"/><circle cx="118" cy="205" r="9"/>
+    <circle cx="845" cy="135" r="9"/><circle cx="898" cy="196" r="9"/>
+    <circle cx="176" cy="640" r="6" opacity="0.5"/><circle cx="858" cy="628" r="6" opacity="0.5"/>
+  </g>
+</svg>

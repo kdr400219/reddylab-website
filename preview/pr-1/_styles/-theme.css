@@ -1,0 +1,54 @@
+[data-dark=false] {
+  --primary: #3d5a52;
+  --secondary: #5b2f84;
+  --text: #121615;
+  --background: #fbfaf8;
+  --background-alt: #f2f0ea;
+  --light-gray: #e2e0da;
+  --gray: #5e6866;
+  --dark-gray: #3a4341;
+  --overlay: #0000000f;
+  --rl-green: #6e9a8c;
+  --rl-purple: #5b2f84;
+  --surface: #ffffff;
+  --surface-border: #e2e0da;
+  --glow: transparent;
+}
+
+[data-dark=true] {
+  --primary: #8fbcae;
+  --secondary: #b48bde;
+  --text: #eaefed;
+  --background: #0b0f11;
+  --background-alt: #10161a;
+  --light-gray: #2a3337;
+  --gray: #93a09d;
+  --dark-gray: #c3cecb;
+  --overlay: #ffffff12;
+  --rl-green: #93c3b4;
+  --rl-purple: #b48bde;
+  --surface: #ffffff0e;
+  --surface-border: #ffffff1f;
+  --glow: #8fbcae59;
+}
+
+:root {
+  --title: "Space Grotesk", sans-serif;
+  --heading: "Space Grotesk", sans-serif;
+  --body: "Inter", sans-serif;
+  --code: "Space Mono", monospace;
+  --large: 1.2rem;
+  --xl: 1.45rem;
+  --xxl: 1.75rem;
+  --thin: 300;
+  --regular: 400;
+  --semi-bold: 500;
+  --bold: 700;
+  --spacing: 1.75;
+  --compact: 1.45;
+  --rounded: 14px;
+  --shadow: 0 18px 40px -28px #00000099;
+  --transition: 0.22s ease;
+}
+
+/*# sourceMappingURL=-theme.css.map */

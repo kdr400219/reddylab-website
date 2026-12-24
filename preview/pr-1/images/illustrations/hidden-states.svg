@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" role="img" aria-label="Schematic energy landscape in which a structural snapshot captures only two of several conformational states">
+  <defs>
+    <linearGradient id="hs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1316"/><stop offset="1" stop-color="#15121f"/>
+    </linearGradient>
+    <radialGradient id="hs-glow" cx="0.5" cy="0.6" r="0.55">
+      <stop offset="0" stop-color="#7A47AB" stop-opacity="0.4"/><stop offset="1" stop-color="#7A47AB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#hs-bg)"/>
+  <ellipse cx="500" cy="440" rx="420" ry="300" fill="url(#hs-glow)"/>
+
+  <!-- axes -->
+  <g stroke="#8FBCAE" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round">
+    <path d="M110 620 H900"/><path d="M110 620 V150"/>
+  </g>
+  <text x="505" y="676" fill="#8FBCAE" fill-opacity="0.65" font-family="Space Mono, monospace" font-size="24" text-anchor="middle" letter-spacing="3">conformational coordinate</text>
+  <text x="74" y="385" fill="#8FBCAE" fill-opacity="0.65" font-family="Space Mono, monospace" font-size="24" text-anchor="middle" letter-spacing="3" transform="rotate(-90 74 385)">free energy</text>
+
+  <!-- the landscape most people see -->
+  <path d="M130 300 C 200 300, 215 470, 285 470 C 350 470, 360 250, 430 250 C 500 250, 515 500, 590 500 C 660 500, 672 290, 742 290 C 812 290, 824 420, 884 420"
+        fill="none" stroke="#9BC6B8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- the substates that a snapshot misses -->
+  <path d="M130 300 C 200 300, 215 470, 285 470 C 316 470, 330 404, 356 404 C 382 404, 392 470, 430 470 C 476 470, 500 250, 560 250 C 596 250, 604 480, 646 480 C 676 480, 690 436, 716 436 C 744 436, 752 500, 790 500 C 836 500, 848 420, 884 420"
+        fill="none" stroke="#B48BDE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12" opacity="0.95"/>
+
+  <!-- the two states a structure resolves -->
+  <g>
+    <circle cx="285" cy="470" r="17" fill="#9BC6B8"/>
+    <circle cx="590" cy="500" r="17" fill="#9BC6B8"/>
+  </g>
+  <!-- the ones it doesn't -->
+  <g fill="#B48BDE">
+    <circle cx="356" cy="404" r="12" opacity="0.9"/>
+    <circle cx="716" cy="436" r="12" opacity="0.9"/>
+  </g>
+
+  <g font-family="Space Mono, monospace" font-size="22" letter-spacing="2">
+    <text x="285" y="528" fill="#9BC6B8" text-anchor="middle">resolved</text>
+    <text x="716" y="394" fill="#B48BDE" text-anchor="middle">hidden</text>
+  </g>
+</svg>
