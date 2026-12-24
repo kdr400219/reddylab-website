@@ -203,10 +203,77 @@ To **reorder the tabs**, change the `order:` number in each page's settings bloc
 
 ---
 
-## Checking your work before it goes live
+## Previewing the site before it goes live
 
-Open a **pull request** instead of committing straight to `main`. GitHub builds a
-preview of your branch and posts a link in the PR. When it looks right, merge.
+### The easy way: open a pull request
 
-For anything bigger, the template's own docs are good:
-<https://greene-lab.gitbook.io/lab-website-template-docs>
+Push your branch, open a PR, and GitHub builds the whole site for you and
+posts a preview link as a comment on the PR. There is nothing to install.
+
+The preview lands at:
+
+    https://www.reddy-lab.com/preview/pr-<number>/
+
+Two things worth knowing:
+
+- The PR build runs the **citation update first**, and the preview build only
+  runs if that succeeds (`needs: update-citations`). If the preview never
+  appears, look at the citation job first — it is usually ORCID being slow or
+  briefly unavailable, and re-running the job fixes it.
+- The preview is committed to the `gh-pages` branch in a `preview/` folder. It
+  does **not** touch the live site; the live pages are rebuilt only when
+  something is merged into `main`. Previews for closed PRs are cleaned up
+  automatically.
+
+To re-run a failed check: **Actions** tab → the failed run → **Re-run jobs** →
+*Re-run failed jobs*. Or close and reopen the PR, which triggers the whole
+thing again.
+
+### The thorough way: build it on your own machine
+
+Useful when you are changing styles and want to see it immediately, without a
+commit for every tweak. The repo ships a Docker setup that installs Ruby,
+Jekyll and the citation tooling for you — you do not need Ruby on your Mac.
+
+1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and open it.
+2. In Terminal:
+
+   ```
+   cd ~/path/to/reddylab-website
+   bash .docker/run.sh
+   ```
+
+3. Wait for it to finish (the first run takes a few minutes), then open
+   <http://localhost:4000>.
+
+It reloads as you save files. Press `Ctrl+C` to stop.
+
+On an Apple Silicon Mac, if the image refuses to build, edit `.docker/run.sh`
+and set `PLATFORM="--platform linux/amd64"` near the top.
+
+### Without Docker
+
+If you would rather run Jekyll directly, you need Ruby 3.1+ and Bundler:
+
+```
+cd ~/path/to/reddylab-website
+bundle install
+bundle exec jekyll serve --livereload
+```
+
+macOS ships an old system Ruby, so this usually means installing a newer one
+first (`brew install ruby`, then adding it to your `PATH`). The Docker route
+above avoids all of that.
+
+### What a broken build looks like
+
+Jekyll fails loudly and names the file and line. The usual causes, in order of
+likelihood:
+
+- A settings block (between the `---` lines) with bad indentation, a stray
+  colon, or an unquoted value containing a colon. Wrap the value in quotes.
+- A `{% ... %}` tag opened and never closed — every `{% if %}` needs an
+  `{% endif %}`, every `{% for %}` an `{% endfor %}`.
+- An `author:` or `image:` pointing at something that does not exist. This one
+  does **not** break the build; it just shows a fallback image or a plain name.
+
