@@ -1,12 +1,13 @@
----
+# DO NOT EDIT, GENERATED AUTOMATICALLY
+
 - id: doi:10.1038/s41594-025-01652-z
   title: Evolutionary analysis reveals the origin of sodium coupling in glutamate
     transporters
   authors:
-  - "**Krishna D. Reddy#**"
+  - '**Krishna D. Reddy#**'
   - Burha Rasool
   - Farideh Badichi Akher
-  - Nemanja Kutlešić
+  - "Nemanja Kutle\u0161i\u0107"
   - Swati Pant
   - Olga Boudker#
   publisher: Nature Structural &amp; Molecular Biology
@@ -36,7 +37,7 @@
     text: 9BH2
     link: https://www.rcsb.org/structure/9BH2
   - type: emdb
-    text: EMD-44526–44530
+    text: "EMD-44526\u201344530"
     link: https://www.ebi.ac.uk/emdb/search/citation_pubmedid:40855135?rows=10
   - type: addgene
     text: Plasmids
@@ -49,7 +50,7 @@
     Ensembles by <sup>19</sup>F NMR and Cryo-EM
   authors:
   - Yun Huang
-  - "**Krishna D. Reddy**"
+  - '**Krishna D. Reddy**'
   - Clay Bracken
   - Biao Qiu
   - Wenhu Zhan
@@ -77,7 +78,7 @@
   title: The archaeal glutamate transporter homologue GltPh shows heterogeneous substrate
     binding
   authors:
-  - "**Krishna D. Reddy#**"
+  - '**Krishna D. Reddy#**'
   - Didar Ciftci
   - Amanda J. Scopelliti
   - Olga Boudker#
@@ -103,7 +104,7 @@
   title: Physicochemical sequence characteristics that influence <i>S</i>-palmitoylation
     propensity
   authors:
-  - "**Krishna D. Reddy^**"
+  - '**Krishna D. Reddy^**'
   - Jashwanth Malipeddi^
   - Shelly DeForte
   - Vikas Pejaver
@@ -121,7 +122,7 @@
     disorder
   authors:
   - Jillian N Whelan^
-  - "**Krishna D. Reddy^**"
+  - '**Krishna D. Reddy^**'
   - Vladimir N Uversky
   - Michael N Teng
   publisher: Molecular BioSystems
@@ -136,7 +137,7 @@
   authors:
   - David A. Mitchell
   - Laura D. Hamel
-  - "**Krishna D. Reddy**"
+  - '**Krishna D. Reddy**'
   - Lynn Farh
   - Logan M. Rettew
   - Phillip R. Sanchez
@@ -152,7 +153,7 @@
     during yeast mitosis
   authors:
   - Insung Na
-  - "**Krishna D. Reddy**"
+  - '**Krishna D. Reddy**'
   - Leonid Breydo
   - Bin Xue
   - Vladimir N Uversky
@@ -167,7 +168,7 @@
     on protein aggregation'
   authors:
   - Leonid Breydo
-  - "**Krishna D. Reddy**"
+  - '**Krishna D. Reddy**'
   - Alessandro Piai
   - Isabella C. Felli
   - Roberta Pierattelli
