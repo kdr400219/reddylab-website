@@ -9,4 +9,3 @@ links:
   email: cjalvarez@usf.edu
 ---
 
-# TODO: a short bio for Claudia.
