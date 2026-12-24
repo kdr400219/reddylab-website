@@ -23,7 +23,6 @@
 {% assign undated = people | where_exp: "m", "m.start == nil" %}
 
 {%- comment -%} today, as a month index: year * 12 + month {%- endcomment -%}
-{% assign now_i = site.time | date: "%Y" | times: 12 | plus: site.time | date: "%m" | times: 1 %}
 {% assign now_y = site.time | date: "%Y" | times: 1 %}
 {% assign now_m = site.time | date: "%m" | times: 1 %}
 {% assign now_i = now_y | times: 12 | plus: now_m %}
