@@ -6,7 +6,5 @@ affiliation: Undergraduate Technician
 # TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
 start: 2026-01
 links:
-  email: TODO@usf.edu
+  email: macedoa@usf.edu
 ---
-
-TODO: a short bio for Ana.
