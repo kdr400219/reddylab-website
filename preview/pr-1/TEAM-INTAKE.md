@@ -12,12 +12,22 @@ fill in a form, press the button, done.
 
 ## 1. Photos
 
-Drop square-ish photos into `images/` (GitHub: **Add file → Upload files**),
-then point each person's `image:` at them. Until then they show lettered
-placeholders from `images/placeholders/`.
+Done for nine people — Krishna, Emilia, Mariah, Morgan, Lian, Jenny, Ana,
+Martyna and Irfan. They live in `images/team/` at 512x512, all framed the same
+way.
 
-Needed for: Lian Jacobs, Jenny Matlack, Claudia Alvarez, Martyna Griciunaite,
-Ana Macedo, Riya George, Joe Mattei, Max Schwarzkopf, and every lab pet.
+Still needed: **Claudia Alvarez**, **Riya George**, **Joe Mattei**,
+**Max Schwarzkopf**, and the lab pets. Send them and they can be cropped to
+match; until then those profiles show lettered placeholders.
+
+Emilia's photo was too tightly cropped to match the shared framing, so it is
+scaled to the same face size, centred and set on black rather than extended. A
+slightly wider original would let it match the others exactly.
+
+Two of the photos already in were small by the time they arrived — Ana
+(200x200) and Jenny (236x295) — so they had to be enlarged about 2.5 to 3x and
+are a little soft. If the originals are larger, resending them will sharpen
+those two.
 
 ## 2. New members — `_members/`
 

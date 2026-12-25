@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="Placeholder for a figure from this paper">
+  <defs><linearGradient id="gnsmb-2025" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1316"/><stop offset="1" stop-color="#15121f"/></linearGradient></defs>
+  <rect width="1000" height="500" fill="url(#gnsmb-2025)"/>
+  <rect x="18" y="18" width="964" height="464" rx="14" fill="none" stroke="#82AEA1" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="12 10"/>
+  <text x="500" y="214" fill="#93C3B4" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle">Nature Structural &amp; Molecular Biology</text>
+  <text x="500" y="268" fill="#B48BDE" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" text-anchor="middle">2025</text>
+  <text x="500" y="332" fill="#93A09D" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle">Drop a representative figure here — see TEAM-INTAKE.md</text>
+</svg>

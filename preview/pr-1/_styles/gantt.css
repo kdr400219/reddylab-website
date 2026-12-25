@@ -7,7 +7,7 @@
   --role-postdoc: #7a47ab;
   --role-phd: #3d5a52;
   --role-programmer: #82aea1;
-  --role-staff: #82aea1;
+  --role-staff: #5f8f80;
   --role-undergrad: #a8c7bd;
   --role-alumni: var(--gray);
 }
@@ -119,6 +119,10 @@
 .gantt-bar[data-role=alumni] {
   background: var(--role-alumni);
 }
+.gantt-bar[data-future=true] {
+  background: transparent !important;
+  border: dashed 2px var(--primary);
+}
 .gantt-bar[data-ongoing=true] {
   mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
 }
@@ -134,6 +138,10 @@
 
 .gantt-bar[data-role=undergrad] .gantt-bar-text {
   color: #15211e;
+}
+
+.gantt-bar[data-future=true] .gantt-bar-text {
+  color: var(--primary);
 }
 
 .gantt-today {
