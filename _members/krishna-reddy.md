@@ -10,7 +10,8 @@ aliases:
   - Krishna D Reddy
 links:
   email: krishnareddy@usf.edu
-  twitter: firewhenreddy
+  google-scholar: https://scholar.google.com/citations?hl=en&user=DYpcik0AAAAJ&view_op=list_works&sortby=pubdate
+  linkedin: https://www.linkedin.com/in/krishna-reddy-b6a14850/
   orcid: 0000-0002-0475-8375
 ---
 
