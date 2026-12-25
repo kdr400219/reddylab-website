@@ -1,0 +1,25 @@
+{% comment %}
+  Lab members, in a fixed order: by rank first, then by how long they have been
+  in the lab (longest-serving first within each rank).
+
+  Rank order is the list below. To change it, reorder the names — they are the
+  `role:` values from each file in _members/, and they must match the keys in
+  _data/types.yaml.
+
+  Usage:
+    {% include member-list.html %}                 current members, by rank
+    {% include member-list.html ranks="alumni" %}  one rank only
+{% endcomment %}
+
+{% assign ranks = include.ranks
+  | default: "pi,postdoc,phd,staff,programmer,undergrad"
+  | split: ","
+%}
+
+{% for rank in ranks %}
+  {% assign rank = rank | strip %}
+  {% assign group = site.members | where: "role", rank | sort: "start" %}
+  {% for member in group %}
+    {% include portrait.html lookup=member.slug %}
+  {% endfor %}
+{% endfor %}

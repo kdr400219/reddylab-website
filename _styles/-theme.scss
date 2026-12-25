@@ -1,54 +1,84 @@
 ---
 ---
 
-// colors
+// ---------------------------------------------------------------------------
+// Reddy Lab — "Deep Field" theme
+//
+// Colours are keyed to the lab logo: sage #82AEA1 and purple #5B2F84, each
+// lifted for contrast where it sits on a dark ground.
+//
+// The site is dark by default (see _scripts/dark-mode.js); the light theme
+// below is a full, supported alternative, not an afterthought.
+// ---------------------------------------------------------------------------
+
+// light theme
 [data-dark="false"] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
-  --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --primary: #3d5a52; // sage, darkened for contrast on paper
+  --secondary: #5b2f84; // logo purple
+  --text: #121615;
+  --background: #fbfaf8;
+  --background-alt: #f2f0ea;
+  --light-gray: #e2e0da;
+  --gray: #5e6866;
+  --dark-gray: #3a4341;
+  --overlay: #0000000f;
+
+  // logo ink
+  --rl-green: #6e9a8c;
+  --rl-purple: #5b2f84;
+
+  // surfaces
+  --surface: #ffffff;
+  --surface-border: #e2e0da;
+  --glow: transparent;
 }
+
+// dark theme (the default)
 [data-dark="true"] {
-  --primary: #0795d9;
-  --secondary: #075985;
-  --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
-  --dark-gray: #b0b0b0;
-  --overlay: #ffffff10;
+  --primary: #8fbcae; // sage, lightened for contrast on near-black
+  --secondary: #b48bde; // purple, lightened to match
+  --text: #eaefed;
+  --background: #0b0f11;
+  --background-alt: #10161a;
+  --light-gray: #2a3337;
+  --gray: #93a09d;
+  --dark-gray: #c3cecb;
+  --overlay: #ffffff12;
+
+  // logo ink
+  --rl-green: #93c3b4;
+  --rl-purple: #b48bde;
+
+  // surfaces
+  --surface: #ffffff0e;
+  --surface-border: #ffffff1f;
+  --glow: #8fbcae59;
 }
 
 :root {
   // font families
-  --title: "IBM Plex Sans", sans-serif;
-  --heading: "IBM Plex Sans", sans-serif;
-  --body: "IBM Plex Sans", sans-serif;
-  --code: "Roboto Mono", monospace;
+  --title: "Space Grotesk", sans-serif;
+  --heading: "Space Grotesk", sans-serif;
+  --body: "Inter", sans-serif;
+  --code: "Space Mono", monospace;
 
   // font sizes
   --large: 1.2rem;
-  --xl: 1.4rem;
-  --xxl: 1.6rem;
+  --xl: 1.45rem;
+  --xxl: 1.75rem;
 
   // font weights
-  --thin: 200;
+  --thin: 300;
   --regular: 400;
   --semi-bold: 500;
-  --bold: 600;
+  --bold: 700;
 
   // text line spacing
-  --spacing: 2;
-  --compact: 1.5;
+  --spacing: 1.75;
+  --compact: 1.45;
 
   // effects
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
-  --transition: 0.2s ease;
+  --rounded: 14px;
+  --shadow: 0 18px 40px -28px #00000099;
+  --transition: 0.22s ease;
 }

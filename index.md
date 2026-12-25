@@ -24,7 +24,7 @@ Cells require membrane transporters to perform continuous, selective movement of
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/illustrations/transport-cycle.svg"
   link="research"
   title="Our Research"
   text=text
@@ -36,8 +36,8 @@ Cells require membrane transporters to perform continuous, selective movement of
 
 {%
   include button.html
-  link="projects"
-  text="Browse our projects"
+  link="research"
+  text="Browse our research"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -47,8 +47,8 @@ Cells require membrane transporters to perform continuous, selective movement of
 
 {%
   include feature.html
-  image="images/photo.jpg"
-  link="projects"
+  image="images/illustrations/sequence-function.svg"
+  link="research"
   title="Our Projects"
   flip=true
   style="bare"

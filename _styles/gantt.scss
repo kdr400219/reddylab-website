@@ -1,0 +1,241 @@
+---
+---
+
+// Lab-member timeline (see _includes/gantt.html)
+//
+// Alignment: .gantt-gutter and .gantt-label share the same flex sizing, and
+// .gantt-plot, .gantt-axis-lane and .gantt-lane share theirs. That is what
+// keeps the gridlines and the "today" marker over the bars. Do not position
+// any of them with a margin or a percentage of the full chart width.
+
+.gantt {
+  --gantt-label: 170px;
+  --gantt-gap: 10px;
+  --gantt-row: 34px;
+  width: 100%;
+  margin: 20px 0;
+
+  --role-pi: #5b2f84;
+  --role-postdoc: #7a47ab;
+  --role-phd: #3d5a52;
+  --role-staff: #5f8f80;
+  --role-programmer: #82aea1;
+  --role-undergrad: #a8c7bd;
+  --role-alumni: var(--gray);
+}
+
+.gantt-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+}
+
+.gantt-inner {
+  position: relative;
+  min-width: calc(var(--gantt-label) + var(--gantt-years) * 110px);
+}
+
+// --- the two shared column widths -------------------------------------------
+
+.gantt-label,
+.gantt-gutter {
+  flex: 0 0 var(--gantt-label);
+  width: var(--gantt-label);
+  padding-right: var(--gantt-gap);
+}
+
+.gantt-lane,
+.gantt-plot,
+.gantt-axis-lane {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+}
+
+// --- axis -------------------------------------------------------------------
+
+.gantt-axis {
+  display: flex;
+  align-items: stretch;
+  border-bottom: solid 1px var(--light-gray);
+}
+
+.gantt-axis-lane {
+  display: grid;
+  grid-template-columns: repeat(var(--gantt-years), 1fr);
+}
+
+.gantt-year {
+  padding: 2px 0 4px 6px;
+  font-size: 0.8rem;
+  color: var(--gray);
+  border-left: solid 1px var(--light-gray);
+}
+
+// --- body, and the overlay that carries gridlines and today -----------------
+
+.gantt-body {
+  position: relative;
+}
+
+.gantt-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: stretch;
+  pointer-events: none;
+}
+
+.gantt-gridlines {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--light-gray) 0 1px,
+    transparent 1px calc(100% / var(--gantt-years))
+  );
+}
+
+.gantt-today {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: dashed 2px var(--primary);
+
+  span {
+    position: absolute;
+    top: -2px;
+    left: 4px;
+    font-size: 0.65rem;
+    color: var(--primary);
+    background: var(--background);
+    padding: 0 3px;
+  }
+}
+
+// --- rows -------------------------------------------------------------------
+
+.gantt-rows {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gantt-row {
+  display: flex;
+  align-items: center;
+  height: var(--gantt-row);
+  margin: 0;
+}
+
+.gantt-label {
+  font-size: 0.85rem;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  a {
+    color: var(--text);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--primary);
+    }
+  }
+}
+
+.gantt-bar {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  height: 20px;
+  min-width: 10px;
+  border-radius: 999px;
+  background: var(--role-undergrad);
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  overflow: hidden;
+  transition: filter var(--transition), height var(--transition);
+
+  &:hover {
+    filter: brightness(1.12);
+    height: 24px;
+  }
+
+  @each $role in pi, postdoc, phd, staff, programmer, undergrad, alumni {
+    &[data-role="#{$role}"] {
+      background: var(--role-#{$role});
+    }
+  }
+
+  &[data-future="true"] {
+    background: transparent !important;
+    border: dashed 2px var(--primary);
+  }
+
+  &[data-ongoing="true"] {
+    mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
+  }
+}
+
+.gantt-bar-text {
+  font-size: 0.7rem;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+.gantt-bar[data-role="undergrad"] .gantt-bar-text {
+  color: #15211e;
+}
+
+.gantt-bar[data-future="true"] .gantt-bar-text {
+  color: var(--primary);
+}
+
+// --- key --------------------------------------------------------------------
+
+.gantt-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 14px;
+  font-size: 0.8rem;
+  color: var(--gray);
+}
+
+.gantt-key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  i {
+    width: 15px;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--role-undergrad);
+
+    @each $role in pi, postdoc, phd, staff, programmer, undergrad, alumni {
+      &[data-role="#{$role}"] {
+        background: var(--role-#{$role});
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .gantt {
+    --gantt-label: 120px;
+  }
+
+  .gantt-bar-text {
+    display: none;
+  }
+}

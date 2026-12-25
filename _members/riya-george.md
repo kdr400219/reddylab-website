@@ -1,0 +1,11 @@
+---
+name: Riya George
+image: images/placeholders/riya-george.svg
+role: undergrad
+description: Undergraduate Researcher
+start: 2026-05
+links:
+  email: riyarebeccageorge@usf.edu
+---
+
+Riya is an undergraduate student developing yeast-based growth assays of transporters. 

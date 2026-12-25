@@ -1,7 +1,7 @@
 ---
 title: Contact
 nav:
-  order: 5
+  order: 8
   tooltip: Email, address, and location
 ---
 
@@ -13,9 +13,11 @@ Our lab is part of the Department of Molecular Medicine at the University of Sou
 
 The primary way join our lab as a PhD student is by being admitted to our umbrella [Medical Sciences PhD program](https://health.usf.edu/medicine/graduatestudies/phd), and then being accepted into our lab following a rotation after the fall of your first year. If you are in another PhD program on USF's campus and are interested in joining the lab, reach out to Krishna to determine options.
 
+There are no direct admission mechanisms for PhD students in the lab, and any emails requesting this are likely to be ignored. 
+
 ## Postdocs
 
-We are currently accepting applications for postdoctoral positions! Please email Krishna with a CV and a statement of interest.
+We are not actively recruiting postdocs, but if you are interested in the lab, please email Krishna with a CV and a statement of interest.
 
 ## Volunteers/Internships
 

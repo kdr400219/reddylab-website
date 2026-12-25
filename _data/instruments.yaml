@@ -1,0 +1,15 @@
+# Instruments and capabilities shown on the Resources page.
+#
+#
+# TODO: these are placeholders based on the methods described on the Research
+# page. Correct the names, models and descriptions, and delete anything we
+# don't actually have access to.
+- title: 'Äkta FPLCs'
+  image: images/placeholders/instrument.svg
+  description: "Our protein purification workhorses (codename: Don't talk to me or my son ever again)"
+- title: 'Nanion SURFE2R'
+  image: images/placeholders/instrument.svg
+  description: 'Label-free transporter measurements via solid-supported membrane electrophysiology'
+- title: 'Coming soon: NanoTemper Prometheus Panta'
+  image: images/placeholders/instrument.svg
+  description: 'Label-free measurements of thermal unfolding, particle sizing, and aggregation'

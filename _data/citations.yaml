@@ -22,7 +22,17 @@
   - type: perspective
     link: https://www.nature.com/articles/s41594-025-01625-2
   - type: pdb
+    text: PDB (5 models)
     link: https://www.rcsb.org/search?q=rcsb_pubmed_container_identifiers.pubmed_id:38106174
+  - type: emdb
+    text: EMDB (5 maps)
+    link: https://www.ebi.ac.uk/emdb/search/citation_pubmedid:38106174
+  - type: addgene
+    link: https://www.addgene.org/240248/
+  - type: data
+    text: Data availability
+    link: https://www.nature.com/articles/s41594-025-01652-z#data-availability
+  image: images/publications/nsmb-2025.svg
 - id: doi:10.1021/jacs.3c01003
   title: Environmentally Ultrasensitive Fluorine Probe to Resolve Protein Conformational
     Ensembles by <sup>19</sup>F NMR and Cryo-EM
@@ -43,6 +53,16 @@
   buttons:
   - type: preprint
     link: https://www.biorxiv.org/content/10.1101/2022.03.29.486269v3
+  - type: pdb
+    text: PDB (2 models)
+    link: https://www.rcsb.org/search?q=rcsb_pubmed_container_identifiers.pubmed_id:37023263
+  - type: emdb
+    text: EMDB maps
+    link: https://www.ebi.ac.uk/emdb/search/citation_pubmedid:37023263
+  - type: data
+    text: Supporting information
+    link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10119980/
+  image: images/Huang_JACS_2023.jpeg
 - id: doi:10.1085/jgp.202213131
   title: The archaeal glutamate transporter homologue GltPh shows heterogeneous substrate
     binding
@@ -61,7 +81,15 @@
   - type: preprint
     link: https://www.biorxiv.org/content/10.1101/2021.07.08.451670v2
   - type: pdb
-    link: https://www.rcsb.org/search?q=rcsb_pubmed_container_identifiers.pubmed_id:35452090
+    text: PDB 7RCP
+    link: https://www.rcsb.org/structure/7RCP
+  - type: emdb
+    text: EMD-24405
+    link: https://www.ebi.ac.uk/emdb/EMD-24405
+  - type: data
+    text: Supplemental data
+    link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9044058/
+  image: images/publications/jgp-2022.svg
 - id: doi:10.1080/07391102.2016.1217275
   title: Physicochemical sequence characteristics that influence <i>S</i>-palmitoylation
     propensity

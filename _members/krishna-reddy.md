@@ -1,14 +1,17 @@
 ---
 name: Krishna Reddy, Ph.D.
-image: images/kdr2001.jpg
+image: images/team/krishna-reddy.jpg
 role: pi
+# TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
+start: 2025-01
 affiliation: Assistant Professor
 aliases:
   - Krishna D. Reddy
   - Krishna D Reddy
 links:
   email: krishnareddy@usf.edu
-  twitter: firewhenreddy
+  google-scholar: https://scholar.google.com/citations?hl=en&user=DYpcik0AAAAJ&view_op=list_works&sortby=pubdate
+  linkedin: https://www.linkedin.com/in/krishna-reddy-b6a14850/
   orcid: 0000-0002-0475-8375
 ---
 

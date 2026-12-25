@@ -11,23 +11,36 @@ Science is a team endeavor. We strive to foster an inclusive, collaborative, and
 
 {% include section.html %}
 
-{% include list.html data="members" component="portrait" filter="role == 'pi'" %}
-{% include list.html data="members" component="portrait" filter="role != 'pi' and role != 'mascot'" %}
+{% comment %}
+  Ordered by rank, then by tenure within each rank.
+  To change the order, edit the rank list in _includes/member-list.html.
+{% endcomment %}
+{% include member-list.html %}
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include section.html %}
+
+## Who's been in the lab, and when
+
+{% include gantt.html %}
+
+{% include section.html background="images/background.svg" dark=true %}
 
 {% include section.html %}
 
 ## Lab Pets
 
-{% include list.html data="members" component="portrait" filter="role == 'mascot'" %}
+The most important members of the lab.
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include member-list.html ranks="mascot" %}
+
+{% include section.html background="images/background.svg" dark=true %}
 
 {% include section.html %}
 
 ## Lab Alumni
 
-{% include list.html data="members" component="portrait" filter="role == 'alumni'" %}
+We're proud of where our people go next.
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include member-list.html ranks="alumni" %}
+
+{% include section.html background="images/background.svg" dark=true %}

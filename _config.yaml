@@ -1,8 +1,13 @@
 # site properties and page defaults
+title: Reddy Lab
+# The logo already reads "REDDY LAB", so the name is not repeated as text in the
+# masthead. The title above is still used for browser tabs, search results and
+# link previews.
+show-title: false
 subtitle: Department of Molecular Medicine · University of South Florida
 description: Structure-function, evolution, and engineering of membrane transport
-header: images/background.jpg
-footer: images/background.jpg
+header: images/background.svg
+footer: images/background.svg
 proofer: false
 # site social media and other links
 links:
@@ -29,6 +34,16 @@ defaults:
       type: "posts"
     values:
       layout: post
+  # markdown files in /_musings
+  - scope:
+      type: "musings"
+    values:
+      layout: musing
+  # markdown files in /_protocols
+  - scope:
+      type: "protocols"
+    values:
+      layout: protocol
 
 collections:
   # generate page for each member
@@ -36,6 +51,14 @@ collections:
     output: true
   # generate page for each post
   posts:
+    output: true
+  # generate page for each musing (lab member perspectives)
+  # HIDDEN FOR NOW: set back to `output: true` when the Musings tab is unhidden,
+  # together with removing `published: false` from musings/index.md.
+  musings:
+    output: false
+  # generate page for each protocol / guide
+  protocols:
     output: true
 
 # jekyll plugins

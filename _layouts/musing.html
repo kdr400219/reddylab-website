@@ -1,0 +1,31 @@
+---
+layout: default
+---
+
+{% include section.html background=page.image %}
+
+<h1 class="center">{{ page.title }}</h1>
+
+{% if page.subtitle %}
+  <p class="center">{{ page.subtitle }}</p>
+{% endif %}
+
+{%
+  include post-info.html
+  author=page.author
+  member=page.member
+  published=page.date
+  updated=page.last_modified_at
+  tags=page.tags
+  taglink="musings"
+%}
+
+{% include section.html %}
+
+{{ content }}
+
+{% include section.html %}
+
+<p class="center">
+  <a href="{{ "musings" | relative_url }}">← All musings</a>
+</p>
