@@ -4,13 +4,12 @@
 # TODO: these are placeholders based on the methods described on the Research
 # page. Correct the names, models and descriptions, and delete anything we
 # don't actually have access to.
-- title: 'TODO: Äkta FPLC'
-  image: images/placeholders/instrument.svg
-  description: 'TODO: protein purification — describe the model and what it''s used
-    for.'
-- title: 'TODO: Fluorimeter / plate reader'
-  image: images/placeholders/instrument.svg
-  description: 'TODO: fluorescence-based transport and binding assays.'
-- title: 'TODO: Electrophysiology rig'
-  image: images/placeholders/instrument.svg
-  description: 'TODO: solid-supported membrane or patch-clamp measurements of transport.'
+- title: 'Äkta FPLCs'
+  image: images/akta.jpg
+  description: 'Our protein purification workhorses (codename: Don't talk to me or my son ever again)'
+- title: 'Nanion SURFE2R'
+  image: images/nanion.jpg
+  description: 'Label-free transporter measurements via solid-supported membrane electrophysiology'
+- title: 'Coming soon: NanoTemper Prometheus Panta'
+  image: images/panta.jpg
+  description: 'Label-free measurements of thermal unfolding, particle sizing, and aggregation'
