@@ -1,6 +1,6 @@
 ---
 name: Lian Jacobs, Ph.D.
-image: images/placeholders/lian-jacobs.svg
+image: images/team/lian-jacobs.jpg
 role: postdoc
 # TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
 start: 2026-08

@@ -1,6 +1,6 @@
 ---
 name: Mariah Cook, Ph.D.
-image: images/mariah.jpg
+image: images/team/mariah.jpg
 role: postdoc
 # TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
 start: 2026-02

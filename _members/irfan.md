@@ -1,6 +1,6 @@
 ---
 name: Irfan Sharif
-image: images/irfan.jpg
+image: images/team/irfan.jpg
 role: alumni
 # Shown under their name. Add where they went next, e.g. "Undergraduate Student · now at Vanderbilt"
 description: Undergraduate Student

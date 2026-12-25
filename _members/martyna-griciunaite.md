@@ -1,6 +1,6 @@
 ---
 name: Martyna Griciunaite
-image: images/placeholders/martyna-griciunaite.svg
+image: images/team/martyna-griciunaite.jpg
 role: phd
 affiliation: Joint with Dr. Yu Chen
 # TODO: replace with the real month Martyna joined (YYYY-MM). See TEAM-INTAKE.md
