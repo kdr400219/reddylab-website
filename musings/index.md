@@ -1,4 +1,13 @@
 ---
+# HIDDEN FOR NOW.
+# `published: false` keeps this page out of the built site entirely: it does not
+# appear in the nav and its URL 404s.
+#
+# To bring it back:
+#   1. delete the `published: false` line below, and
+#   2. in _config.yaml, set the `musings:` collection back to `output: true`
+#      so each individual musing gets its own page again.
+published: false
 title: Musings
 nav:
   order: 6

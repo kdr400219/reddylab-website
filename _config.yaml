@@ -53,8 +53,10 @@ collections:
   posts:
     output: true
   # generate page for each musing (lab member perspectives)
+  # HIDDEN FOR NOW: set back to `output: true` when the Musings tab is unhidden,
+  # together with removing `published: false` from musings/index.md.
   musings:
-    output: true
+    output: false
   # generate page for each protocol / guide
   protocols:
     output: true

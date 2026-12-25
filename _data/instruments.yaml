@@ -5,11 +5,11 @@
 # page. Correct the names, models and descriptions, and delete anything we
 # don't actually have access to.
 - title: 'Äkta FPLCs'
-  image: images/akta.jpg
-  description: 'Our protein purification workhorses (codename: Don't talk to me or my son ever again)'
+  image: images/placeholders/instrument.svg
+  description: "Our protein purification workhorses (codename: Don't talk to me or my son ever again)"
 - title: 'Nanion SURFE2R'
-  image: images/nanion.jpg
+  image: images/placeholders/instrument.svg
   description: 'Label-free transporter measurements via solid-supported membrane electrophysiology'
 - title: 'Coming soon: NanoTemper Prometheus Panta'
-  image: images/panta.jpg
+  image: images/placeholders/instrument.svg
   description: 'Label-free measurements of thermal unfolding, particle sizing, and aggregation'

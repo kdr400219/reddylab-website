@@ -27,8 +27,15 @@ Written up by lab members, for lab members. If you follow one and it doesn't wor
 
 {% include list.html data="protocols" component="post-excerpt" %}
 
-{% include section.html %}
+{% comment %}
+  HIDDEN FOR NOW - the Shared knowledge section.
 
+  Everything from here to the closing tag on the last line of this file is kept
+  in the file but not rendered.
+
+  To bring it back: delete this opening line and the closing tag on the last
+  line, then put a section separator back above the heading:
+    {{ "{" }}% include section.html %}
 ## Shared knowledge
 
 Things that aren't protocols but that we keep having to look up.
@@ -56,3 +63,4 @@ Things that aren't protocols but that we keep having to look up.
 {% endcapture %}
 
 {% include grid.html content=content %}
+{% endcomment %}

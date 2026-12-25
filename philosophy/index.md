@@ -1,4 +1,11 @@
 ---
+# HIDDEN FOR NOW.
+# `published: false` keeps this page out of the built site entirely: it does not
+# appear in the nav and its URL 404s. The file and its content are untouched.
+#
+# To bring it back: delete the `published: false` line below. Nothing else is
+# needed — the `nav:` block already puts it back in the menu in the right place.
+published: false
 title: Our Philosophy
 nav:
   order: 4

@@ -277,3 +277,46 @@ likelihood:
 - An `author:` or `image:` pointing at something that does not exist. This one
   does **not** break the build; it just shows a fallback image or a plain name.
 
+---
+
+## Hidden sections, and how to bring them back
+
+Three things are written and working but hidden from the live site. Nothing was
+deleted — each is one or two lines away from reappearing.
+
+### Our Philosophy
+
+`philosophy/index.md` starts with `published: false`. That keeps the page out of
+the built site entirely: no nav entry, and its URL 404s.
+
+**To unhide:** delete the `published: false` line. The `nav:` block below it
+already puts the tab back in the right position.
+
+### Musings
+
+Two things hide this one, because the tab and the individual posts are separate:
+
+1. `musings/index.md` starts with `published: false` — same as above.
+2. `_config.yaml` sets the `musings:` collection to `output: false`, so each
+   musing in `_musings/` stops getting its own page.
+
+**To unhide:** delete `published: false` from `musings/index.md`, **and** change
+`output: false` back to `output: true` under `musings:` in `_config.yaml`. Doing
+only the first leaves every post on the list linking to a 404.
+
+Note the Site Updater still offers a Musings tab. Anything written there lands
+in `_musings/` correctly and simply waits, unseen, until the tab is unhidden.
+
+### Shared knowledge, on the Resources page
+
+This one is a section inside a page rather than a page of its own, so it is
+wrapped in a Liquid comment. Open `resources/index.md`: everything from the
+`comment` tag down to the closing tag on the last line is kept in the file but
+not rendered.
+
+**To unhide:** delete those two tag lines, then put a separator back above the
+heading so it does not run into the section before it:
+
+```
+{% raw %}{% include section.html %}{% endraw %}
+```
