@@ -1,13 +1,14 @@
 .gantt {
   --gantt-label: 170px;
+  --gantt-gap: 10px;
   --gantt-row: 34px;
   width: 100%;
   margin: 20px 0;
   --role-pi: #5b2f84;
   --role-postdoc: #7a47ab;
   --role-phd: #3d5a52;
-  --role-programmer: #82aea1;
   --role-staff: #5f8f80;
+  --role-programmer: #82aea1;
   --role-undergrad: #a8c7bd;
   --role-alumni: var(--gray);
 }
@@ -23,29 +24,80 @@
   min-width: calc(var(--gantt-label) + var(--gantt-years) * 110px);
 }
 
+.gantt-label,
+.gantt-gutter {
+  flex: 0 0 var(--gantt-label);
+  width: var(--gantt-label);
+  padding-right: var(--gantt-gap);
+}
+
+.gantt-lane,
+.gantt-plot,
+.gantt-axis-lane {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+}
+
 .gantt-axis {
-  display: grid;
-  grid-template-columns: repeat(var(--gantt-years), 1fr);
-  margin-left: var(--gantt-label);
+  display: flex;
+  align-items: stretch;
   border-bottom: solid 1px var(--light-gray);
 }
 
+.gantt-axis-lane {
+  display: grid;
+  grid-template-columns: repeat(var(--gantt-years), 1fr);
+}
+
 .gantt-year {
-  position: relative;
   padding: 2px 0 4px 6px;
   font-size: 0.8rem;
   color: var(--gray);
   border-left: solid 1px var(--light-gray);
 }
 
+.gantt-body {
+  position: relative;
+}
+
+.gantt-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: stretch;
+  pointer-events: none;
+}
+
+.gantt-gridlines {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(to right, var(--light-gray) 0 1px, transparent 1px calc(100% / var(--gantt-years)));
+}
+
+.gantt-today {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: dashed 2px var(--primary);
+}
+.gantt-today span {
+  position: absolute;
+  top: -2px;
+  left: 4px;
+  font-size: 0.65rem;
+  color: var(--primary);
+  background: var(--background);
+  padding: 0 3px;
+}
+
 .gantt-rows {
+  position: relative;
   list-style: none;
   margin: 0;
   padding: 0;
-  position: relative;
-  background-image: repeating-linear-gradient(to right, var(--light-gray) 0 1px, transparent 1px calc((100% - var(--gantt-label)) / var(--gantt-years)));
-  background-position: var(--gantt-label) 0;
-  background-size: calc(100% - var(--gantt-label)) 100%;
 }
 
 .gantt-row {
@@ -56,9 +108,6 @@
 }
 
 .gantt-label {
-  flex: 0 0 var(--gantt-label);
-  width: var(--gantt-label);
-  padding-right: 10px;
   font-size: 0.85rem;
   text-align: right;
   white-space: nowrap;
@@ -71,13 +120,6 @@
 }
 .gantt-label a:hover {
   color: var(--primary);
-}
-
-.gantt-lane {
-  position: relative;
-  flex: 1 1 auto;
-  height: 100%;
-  min-width: 0;
 }
 
 .gantt-bar {
@@ -107,11 +149,11 @@
 .gantt-bar[data-role=phd] {
   background: var(--role-phd);
 }
-.gantt-bar[data-role=programmer] {
-  background: var(--role-programmer);
-}
 .gantt-bar[data-role=staff] {
   background: var(--role-staff);
+}
+.gantt-bar[data-role=programmer] {
+  background: var(--role-programmer);
 }
 .gantt-bar[data-role=undergrad] {
   background: var(--role-undergrad);
@@ -144,25 +186,6 @@
   color: var(--primary);
 }
 
-.gantt-today {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  margin-left: var(--gantt-label);
-  width: 0;
-  border-left: dashed 2px var(--primary);
-  pointer-events: none;
-}
-.gantt-today span {
-  position: absolute;
-  top: -2px;
-  left: 4px;
-  font-size: 0.65rem;
-  color: var(--primary);
-  background: var(--background);
-  padding: 0 3px;
-}
-
 .gantt-key {
   display: flex;
   flex-wrap: wrap;
@@ -192,11 +215,11 @@
 .gantt-key-item i[data-role=phd] {
   background: var(--role-phd);
 }
-.gantt-key-item i[data-role=programmer] {
-  background: var(--role-programmer);
-}
 .gantt-key-item i[data-role=staff] {
   background: var(--role-staff);
+}
+.gantt-key-item i[data-role=programmer] {
+  background: var(--role-programmer);
 }
 .gantt-key-item i[data-role=undergrad] {
   background: var(--role-undergrad);
