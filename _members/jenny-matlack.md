@@ -4,9 +4,8 @@ image: images/placeholders/jenny-matlack.svg
 role: postdoc
 affiliation: Postdoctoral Researcher
 # TODO: replace with the real month this person joined (YYYY-MM). See TEAM-INTAKE.md
-start: 2025-10
+start: 2026-06
 links:
-  email: TODO@usf.edu
+  email: jenetmatlack@usf.edu
 ---
 
-TODO: a short bio for Jenny.
