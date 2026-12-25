@@ -20,6 +20,10 @@ Still needed: **Claudia Alvarez**, **Riya George**, **Joe Mattei**,
 **Max Schwarzkopf**, and the lab pets. Send them and they can be cropped to
 match; until then those profiles show lettered placeholders.
 
+Emilia's photo was too tightly cropped to match the shared framing, so it is
+scaled to the same face size, centred and set on black rather than extended. A
+slightly wider original would let it match the others exactly.
+
 Two of the photos already in were small by the time they arrived — Ana
 (200x200) and Jenny (236x295) — so they had to be enlarged about 2.5 to 3x and
 are a little soft. If the originals are larger, resending them will sharpen
