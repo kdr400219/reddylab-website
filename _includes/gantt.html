@@ -34,9 +34,12 @@
   {% assign sp = first.start | split: "-" %}
   {% assign min_i = sp[0] | times: 12 | plus: sp[1] %}
 
-  {%- comment -%} latest end (or today) {%- endcomment -%}
+  {%- comment -%} latest end, start or today {%- endcomment -%}
   {% assign max_i = now_i %}
   {% for m in dated %}
+    {% assign sp2 = m.start | split: "-" %}
+    {% assign si2 = sp2[0] | times: 12 | plus: sp2[1] %}
+    {% if si2 > max_i %}{% assign max_i = si2 %}{% endif %}
     {% if m.end %}
       {% assign ep = m.end | split: "-" %}
       {% assign ei = ep[0] | times: 12 | plus: ep[1] %}
@@ -77,13 +80,19 @@
             {% assign ei = now_i %}
             {% assign ongoing = true %}
           {% endif %}
+          {% assign future = false %}
+          {% if si >= now_i %}
+            {% assign future = true %}
+            {% assign ongoing = false %}
+            {% assign ei = si | plus: 3 %}
+          {% endif %}
           {% assign dur = ei | minus: si %}
           {% if dur < 1 %}{% assign dur = 1 %}{% endif %}
           {% assign left_pct = si | minus: chart_start | times: 10000 | divided_by: span %}
           {% assign width_pct = dur | times: 10000 | divided_by: span %}
           {% assign type = site.data.types[m.role] %}
           {% assign label = m.description | default: type.description %}
-          {% if ongoing %}{% assign range = m.start | append: " – present" %}{% else %}{% assign range = m.start | append: " – " | append: m.end %}{% endif %}
+          {% if future %}{% assign range = "joins " | append: m.start %}{% elsif ongoing %}{% assign range = m.start | append: " – present" %}{% else %}{% assign range = m.start | append: " – " | append: m.end %}{% endif %}
 
           <li class="gantt-row">
             <div class="gantt-label">
@@ -94,10 +103,11 @@
                 class="gantt-bar"
                 data-role="{{ m.role }}"
                 {% if ongoing %}data-ongoing="true"{% endif %}
+                {% if future %}data-future="true"{% endif %}
                 style="left: {{ left_pct | divided_by: 100.0 }}%; width: {{ width_pct | divided_by: 100.0 }}%"
                 data-tooltip="{{ m.name | regex_strip | xml_escape }} — {{ range | xml_escape }}"
               >
-                <span class="gantt-bar-text">{{ label }}</span>
+                <span class="gantt-bar-text">{% if future %}joins {{ m.start }}{% else %}{{ label }}{% endif %}</span>
               </div>
             </div>
           </li>

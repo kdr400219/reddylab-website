@@ -118,6 +118,12 @@
     }
   }
 
+  // someone who has not started yet: outlined, not filled
+  &[data-future="true"] {
+    background: transparent !important;
+    border: dashed 2px var(--primary);
+  }
+
   // an open-ended bar fades out at its right edge
   &[data-ongoing="true"] {
     mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
@@ -135,6 +141,10 @@
 
 .gantt-bar[data-role="undergrad"] .gantt-bar-text {
   color: #15211e;
+}
+
+.gantt-bar[data-future="true"] .gantt-bar-text {
+  color: var(--primary);
 }
 
 .gantt-today {
